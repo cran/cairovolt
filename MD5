@@ -1,0 +1,8 @@
+dee1e87374517e6b26745cf20e7cefca *DESCRIPTION
+261bfd23fd1b151e78ebdae8faba02bc *LICENSE
+0349e0b49c98b8737b5402c8b2212b7b *NAMESPACE
+93ef56ba87f0ddd1911da44e8e9f2749 *R/cairovolt.R
+a6e44302fe899ada660d7ccf3e23ffab *README.md
+e839ebb6893f237b4c557bc938a242c4 *man/cairovolt_dataset.Rd
+af5f625be008def4944547fe60e9d60c *man/calculate_energy_wh.Rd
+11081f20788c1653da5db581d6bc44b9 *man/compare_chargers.Rd
